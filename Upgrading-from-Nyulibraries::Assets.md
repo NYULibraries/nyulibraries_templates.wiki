@@ -9,7 +9,7 @@ gem 'nyulibraries_javascripts', github: 'NYULibraries/nyulibraries_javascripts'
 
 2. Since mustache was removed in favor of ERB, convert any layout files in app/views to helper files in app/helpers. You can usually copy the methods directly into a helper.
 
-1. Namespace all required javascripts, stylesheets, and explicitly-rendered views under their respective gems: `nyulibraries_javascripts`, `nyulibraries_stylesheets`, and `nyulibraries_templates`. If integration tests exist on the client project, you can run these to identify assets not found without these namespaces.
+3. Namespace all required javascripts, stylesheets, and explicitly-rendered views under their respective gems: `nyulibraries_javascripts`, `nyulibraries_stylesheets`, and `nyulibraries_templates`. If integration tests exist on the client project, you can run these to identify assets not found without these namespaces.
 
 1. Replace any references to the helper method `views` with `institution_views`.
 
