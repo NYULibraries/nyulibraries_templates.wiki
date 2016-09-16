@@ -20,6 +20,15 @@
  //= require nyulibraries_javascripts/nyulibraries
  ```
 
+ In SCSS the following:
+ ```
+ @import "nyulibraries";
+ ```
+ becomes:
+ ```
+ @import "nyulibraries_stylesheets/nyulibraries";
+ ```
+
 1. Replace any references to the helper method `views` with `institution_views`.
 
 1. The helper method `page_entries_info_sunspot` was removed and copied into the only known repo that uses it: [privileges](https://github.com/NYULibraries/privileges/commit/f47df8d34b4629e965e3dad589e7dce766613f83). Check that this method isn't used.
