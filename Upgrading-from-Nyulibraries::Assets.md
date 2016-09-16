@@ -21,6 +21,6 @@
 
 1. Add the following to your `.gitignore` for Compass integration in nyulibraries_institutions:
 
-```
-app/assets/images/nyulibraries_stylesheets/icons-*.png
-```
+ ```
+ app/assets/images/nyulibraries_stylesheets/icons-*.png
+ ```
