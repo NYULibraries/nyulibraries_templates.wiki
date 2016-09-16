@@ -11,6 +11,15 @@
 
 3. Namespace all required javascripts, stylesheets, and explicitly-rendered views under their respective gems: `nyulibraries_javascripts`, `nyulibraries_stylesheets`, and `nyulibraries_templates`. If integration tests exist on the client project, you can run these to identify assets not found without these namespaces.
 
+ For example, in javascripts the following:
+ ```
+ //= require nyulibraries
+ ```
+ becomes:
+ ```
+ //= require nyulibraries_javascripts/nyulibraries
+ ```
+
 1. Replace any references to the helper method `views` with `institution_views`.
 
 1. The helper method `page_entries_info_sunspot` was removed and copied into the only known repo that uses it: [privileges](https://github.com/NYULibraries/privileges/commit/f47df8d34b4629e965e3dad589e7dce766613f83). Check that this method isn't used.
