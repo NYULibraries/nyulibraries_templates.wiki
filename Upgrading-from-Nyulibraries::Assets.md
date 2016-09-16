@@ -18,3 +18,9 @@ gem 'nyulibraries_javascripts', github: 'NYULibraries/nyulibraries_javascripts'
 1. Since the JQuery UI CSS dependency was removed, check that it's not used in the client project by searching for `"ui-"`.
 
 1. Since FontAwesome dependency was removed, check that it's not used in the client project by searching for `"fa-"`.
+
+1. Add the following to your `.gitignore` for Compass integration in nyulibraries_institutions:
+
+```
+app/assets/images/nyulibraries_stylesheets/icons-*.png
+```
