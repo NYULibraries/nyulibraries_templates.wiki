@@ -6,3 +6,15 @@ gem 'nyulibraries_templates', github: 'NYULibraries/nyulibraries_templates', bra
 gem 'nyulibraries_institutions', github: 'NYULibraries/nyulibraries_institutions', branch: 'feature/improve_tests'
 gem 'nyulibraries_javascripts', github: 'NYULibraries/nyulibraries_javascripts'
 ```
+
+1. Since mustache was removed in favor of ERB, convert any layout files in app/views to helper files in app/helpers. You can usually copy the methods directly into a helper.
+
+3. Namespace all required javascripts, stylesheets, and explicitly-rendered views under their respective gems: `nyulibraries_javascripts`, `nyulibraries_stylesheets`, and `nyulibraries_templates`. If integration tests exist on the client project, you can run these to identify assets not found without these namespaces.
+
+4. Replace any references to the helper method `views` with `institution_views`.
+
+5. The helper method `page_entries_info_sunspot` was removed and copied into the only known repo that uses it: [privileges](https://github.com/NYULibraries/privileges/commit/f47df8d34b4629e965e3dad589e7dce766613f83). Check that this method isn't used.
+
+6. Since the JQuery UI CSS dependency was removed, check that it's not used in the client project by searching for `"ui-"`.
+
+7. Since FontAwesome dependency was removed, check that it's not used in the client project by searching for `"fa-"`.
