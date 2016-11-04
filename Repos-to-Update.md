@@ -10,11 +10,11 @@ On master:
 On branch `feature/new_assets_repos`:
 
 - findingaids
+- login
 
 ## Need to Update
 
 - primo-web-custom
 - getit
-- login
 - eshelf
 - ichabod
