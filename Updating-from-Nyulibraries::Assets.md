@@ -1,10 +1,10 @@
 1. Remove `nyulibraries-assets` gem and add new gems to your Gemfile:
 
  ```
- gem 'nyulibraries_stylesheets', github: 'NYULibraries/nyulibraries_stylesheets'
- gem 'nyulibraries_templates', github: 'NYULibraries/nyulibraries_templates'
- gem 'nyulibraries_institutions', github: 'NYULibraries/nyulibraries_institutions'
- gem 'nyulibraries_javascripts', github: 'NYULibraries/nyulibraries_javascripts'
+gem 'nyulibraries_stylesheets', git: 'https://github.com/NYULibraries/nyulibraries_stylesheets'
+gem 'nyulibraries_templates', git: 'https://github.com/NYULibraries/nyulibraries_templates'
+gem 'nyulibraries_institutions', git: 'https://github.com/NYULibraries/nyulibraries_institutions'
+gem 'nyulibraries_javascripts', git: 'https://github.com/NYULibraries/nyulibraries_javascripts'
  ```
 
 2. Since mustache was removed in favor of ERB, convert any layout files in app/views to helper files in app/helpers. You can usually copy the methods directly into a helper.
