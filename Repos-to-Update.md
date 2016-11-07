@@ -5,7 +5,7 @@ On master:
 - privileges 
 - marli
 - umbra
-- login
+- rooms
 
 On branch `feature/new_assets_repos`:
 
