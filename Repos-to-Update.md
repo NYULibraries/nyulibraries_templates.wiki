@@ -6,15 +6,15 @@ On master:
 - marli
 - umbra
 - rooms
+- login
 
 On branch `feature/new_assets_repos`:
 
 - findingaids
-- login
+- getit
 
 ## Need to Update
 
 - primo-web-custom
-- getit
 - eshelf
 - ichabod
