@@ -7,11 +7,12 @@ On master:
 - umbra
 - rooms
 - login
+- findingaids
+- getit
 
 On branch `feature/new_assets_repos`:
 
-- findingaids
-- getit
+N/A
 
 ## Need to Update
 
