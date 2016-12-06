@@ -1,11 +1,16 @@
 ## Already Updated
 
-On master:
+Deployed with tags:
 
 - privileges 
 - marli
 - umbra
+
+Tags on master:
+
 - rooms
+
+Updated without tags:
 - login
 - findingaids
 
