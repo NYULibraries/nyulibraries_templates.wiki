@@ -23,7 +23,15 @@ gem install bundler passenger --no-ri --no-rdoc
 passenger-install-apache2-module 
 ```
 
-6. Copy the apache config that the installer outputted and insert into your passenger config:
+6. The installer should have outputted apache config like so:
+```
+LoadModule passenger_module /apps/wsops/.rvm/gems/ruby-$RUBY_VERSION/gems/passenger-$PASSENGER_VERSION/buildout/apache2/mod_passenger.so
+   <IfModule mod_passenger.c>
+     PassengerRoot /apps/wsops/.rvm/gems/ruby-$RUBY_VERSION/gems/passenger-$PASSENGER_VERSION
+     PassengerDefaultRuby /apps/wsops/.rvm/gems/ruby-$RUBY_VERSION/wrappers/ruby
+   </IfModule>
+```
+Insert this into your passenger config (replacing old config for previous versions):
 ```
 sudoedit /etc/httpd/conf.d/passenger.conf
 ```
